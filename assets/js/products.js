@@ -22,5 +22,17 @@ const products = [
     affiliateLink: "https://s.shopee.ph/4qHlIMiGRu",
     rating: 4.8,
     isTrending: true
+  },
+  {
+    id: "prod-003",
+    title: "500ml Insulated Vacuum Flask Gift Set (3 Mugs)",
+    slug: "500ml-insulated-vacuum-flask-gift-set",
+    hook: "Keep drinks hot or cold on the go—complete with 3 portable mugs in a sleek gift-ready box.",
+    description: "Double-wall insulated 500ml vacuum flask that keeps beverages hot or cold for hours, packaged in a gift box with three matching portable mugs for work, travel, or gifting.",
+    category: "Home & Kitchen",
+    image: "https://images.unsplash.com/photo-1602143407151-7111542de6e8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    affiliateLink: "https://s.shopee.ph/4VeuynFxbD",
+    rating: 4.8,
+    isTrending: true
   }
 ];
