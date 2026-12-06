@@ -46,5 +46,17 @@ const products = [
     affiliateLink: "https://s.shopee.ph/4VeuzUoUee",
     rating: 4.8,
     isTrending: true
+  },  
+  {
+    id: "prod-005",
+    title: "4-in-1 Fruit & Vegetable Juicer Machine (Wide Feed Chute)",
+    slug: "4-in-1-fruit-vegetable-juicer-machine",
+    hook: "Extract fresh, pulp-free fruit and vegetable juice in seconds with a wide feed chute and automatic pulp separator.",
+    description: "Make nutrient-packed fruit and vegetable juices effortlessly with this 4-in-1 juicer machine—featuring a wide feed chute for whole produce and a built-in juice and pulp separator for smooth, refreshing drinks.",
+    category: "Home & Kitchen",
+    image: "https://images.unsplash.com/photo-1622597467836-f3285f2131b8?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    affiliateLink: "https://s.shopee.ph/1LhtE68bje",
+    rating: 4.8,
+    isTrending: true
   }
 ];
