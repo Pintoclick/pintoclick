@@ -10,5 +10,17 @@ const products = [
     affiliateLink: "https://go.smoothiediet.com/?hopId=6895dd14-91ab-4d81-9e52-9bd0234c5446",
     rating: 4.8,
     isTrending: true
+  },
+  {
+    id: "prod-002",
+    title: "Portable Juicer Blender 2 Cups",
+    slug: "portable-juicer-blender-2-cups",
+    hook: "Rechargeable fruit and vegetable shake blender with two cups.",
+    description: "Blend fresh fruit and vegetable shakes or juices anywhere with a rechargeable portable juicer machine that includes two cups.",
+    category: "Home & Kitchen",
+    image: "https://images.unsplash.com/photo-1570222094114-d054a817e56b?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    affiliateLink: "https://s.shopee.ph/4qHlIMiGRu",
+    rating: 4.8,
+    isTrending: true
   }
 ];
