@@ -34,8 +34,8 @@ const products = [
     affiliateLink: "https://s.shopee.ph/4VeuynFxbD",
     rating: 4.8,
     isTrending: true
-    },
-    {
+  },
+  {
     id: "prod-004",
     title: "Gold Star Heavy-Duty Electric Food Processor & Meat Grinder",
     slug: "gold-star-electric-food-processor-meat-grinder",
