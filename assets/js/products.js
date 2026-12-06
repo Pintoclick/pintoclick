@@ -34,5 +34,17 @@ const products = [
     affiliateLink: "https://s.shopee.ph/4VeuynFxbD",
     rating: 4.8,
     isTrending: true
+    },
+    {
+    id: "prod-004",
+    title: "Gold Star Heavy-Duty Electric Food Processor & Meat Grinder",
+    slug: "gold-star-electric-food-processor-meat-grinder",
+    hook: "Chop, mince, and grind meat or veggies in seconds with this heavy-duty multi-function kitchen powerhouse.",
+    description: "Save prep time in the kitchen with the Gold Star heavy-duty electric food processor and meat grinder—designed for fast, effortless chopping, mincing, and grinding of meats, vegetables, and spices.",
+    category: "Home & Kitchen",
+    image: "https://images.unsplash.com/photo-1585515320310-259814833e62?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80",
+    affiliateLink: "https://s.shopee.ph/4VeuzUoUee",
+    rating: 4.8,
+    isTrending: true
   }
 ];
